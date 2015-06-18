@@ -1,0 +1,4 @@
+
+# Donate your blood
+
+Save a life, donate your blood. present most people like to donate their blood to save life's. many number of blood donation societies ,hospitals and other organizations organize blood donation camps. but they have no any proper way to inform it to blood donor's in the area. commonly they use posters to inform about the donation and some times it is not proper. some other countries have online communities, android applications to share their notifications. so our project approach is to create web page and android application to share notifications among blood donors, hospitals and blood donation communities in our country.  
